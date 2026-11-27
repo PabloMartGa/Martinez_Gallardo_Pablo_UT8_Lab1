@@ -1,3 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cronicas_Dinamicas</string>
+    <string name="app_name">El Consejo de Elrond</string>
+
+    <!-- Texto de los botones -->
+    <string name="btn_gandalf">Gandalf</string>
+    <string name="btn_aragorn">Aragorn</string>
+    <string name="btn_legolas">Legolas</string>
+
+
 </resources>

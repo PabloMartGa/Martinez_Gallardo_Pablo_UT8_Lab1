@@ -7,5 +7,9 @@
     <string name="btn_aragorn">Aragorn</string>
     <string name="btn_legolas">Legolas</string>
 
+    <!-- Etiquetas del fragmento -->
+    <string name="etiqueta_linaje">Linaje</string>
+    <string name="etiqueta_mensaje">Mensaje en el Consejo</string>
+
 
 </resources>

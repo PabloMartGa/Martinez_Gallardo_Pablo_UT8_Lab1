@@ -10,7 +10,7 @@ import androidx.fragment.app.Fragment
 // Fragmento que muestra la ficha de un heroe del Consejo.
 // Tiene que tener constructor vacio: Android lo recrea el solo (por ejemplo al girar
 // la pantalla) y por eso los datos van en el Bundle de arguments, no en el constructor.
-class FragmentoHere : Fragment() {
+class FragmentoHeroe : Fragment() {
 
     // Datos que se leen de los argumentos
     private var heroe: String = ""
@@ -50,8 +50,8 @@ class FragmentoHere : Fragment() {
         private const val ARG_MENSAJE = "arg_mensaje"
 
         // Forma de crear el fragmento: mete los datos en el Bundle y lo asigna a arguments
-        fun newInstance(heroe: String, linaje: String, mensaje: String): FragmentoHere {
-            return FragmentoHere().apply {
+        fun newInstance(heroe: String, linaje: String, mensaje: String): FragmentoHeroe {
+            return FragmentoHeroe().apply {
                 arguments = Bundle().apply {
                     putString(ARG_HEROE, heroe)
                     putString(ARG_LINAJE, linaje)

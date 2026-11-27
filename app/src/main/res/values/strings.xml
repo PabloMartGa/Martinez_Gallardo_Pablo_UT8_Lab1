@@ -11,6 +11,11 @@
     <string name="etiqueta_linaje">Linaje</string>
     <string name="etiqueta_mensaje">Mensaje en el Consejo</string>
 
+    <!-- Valores por defecto por si el Bundle viniera vacio -->
+    <string name="heroe_desconocido">Héroe desconocido</string>
+    <string name="linaje_desconocido">Linaje desconocido</string>
+    <string name="mensaje_vacio">Sin mensaje</string>
+
     <!-- Dataset del laboratorio: Gandalf -->
     <string name="gandalf_nombre">Gandalf el Gris</string>
     <string name="gandalf_linaje">Istari (Orden de los Magos)</string>

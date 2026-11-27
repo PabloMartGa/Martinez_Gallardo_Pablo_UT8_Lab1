@@ -11,5 +11,18 @@
     <string name="etiqueta_linaje">Linaje</string>
     <string name="etiqueta_mensaje">Mensaje en el Consejo</string>
 
+    <!-- Dataset del laboratorio: Gandalf -->
+    <string name="gandalf_nombre">Gandalf el Gris</string>
+    <string name="gandalf_linaje">Istari (Orden de los Magos)</string>
+    <string name="gandalf_mensaje">\"El Anillo Único debe ser destruido en las grietas del Monte del Destino.\"</string>
 
+    <!-- Dataset del laboratorio: Aragorn -->
+    <string name="aragorn_nombre">Aragorn</string>
+    <string name="aragorn_linaje">Heredero de Isildur</string>
+    <string name="aragorn_mensaje">\"Si con mi vida o mi muerte puedo protegerte, lo haré. Cuenta con mi espada.\"</string>
+
+    <!-- Dataset del laboratorio: Legolas -->
+    <string name="legolas_nombre">Legolas</string>
+    <string name="legolas_linaje">Reino del Bosque Negro</string>
+    <string name="legolas_mensaje">\"Las sombras crecen en el Este; los elfos marcharán junto a los hombres.\"</string>
 </resources>
